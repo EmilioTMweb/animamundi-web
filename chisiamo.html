@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chi siamo - Anima Mundi. La nostra storia, filosofia e valori nel settore agroalimentare dal 2001.">
+    <title>Chi Siamo - Anima Mundi | Consulenza Agroalimentare</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        serif: ['Playfair Display', 'Georgia', 'serif'],
+                    },
+                    container: {
+                        center: true,
+                        padding: '1.5rem',
+                        screens: {
+                            sm: '640px',
+                            md: '768px',
+                            lg: '1024px',
+                            xl: '1280px',
+                            '2xl': '1536px',
+                        },
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .bg-slide-layer { transition: opacity 1.2s ease-in-out; }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-700 bg-emerald-100">
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 lg:h-20">
+                <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-emerald-900">
+                    <img src="https://static.wixstatic.com/media/b40c0f_7118b9d1d0f245cd8a364a70626623c0.jpg/v1/fill/w_280,h_272,al_c,lg_1,q_80,enc_avif,quality_auto/b40c0f_7118b9d1d0f245cd8a364a70626623c0.jpg" alt="Anima Mundi" class="h-[50px] w-auto rounded-lg object-cover flex-shrink-0">
+                    Anima Mundi
+                </a>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="text-gray-700 hover:text-emerald-600 transition-colors font-medium">Home</a>
+                    <a href="chisiamo.html" class="text-emerald-600 font-medium">Chi Siamo</a>
+                    <a href="contatti.html" class="text-gray-700 hover:text-emerald-600 transition-colors font-medium">Contatti</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden p-2 text-gray-600 hover:text-emerald-600" aria-label="Menu">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="container mx-auto px-4 py-4 space-y-3">
+                <a href="index.html" class="block text-gray-700 hover:text-emerald-600 font-medium">Home</a>
+                <a href="chisiamo.html" class="block text-emerald-600 font-medium">Chi Siamo</a>
+                <a href="contatti.html" class="block text-gray-700 hover:text-emerald-600 font-medium">Contatti</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- I Fondatori -->
+    <section class="pt-24 lg:pt-28 pb-8 lg:pb-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14 items-center">
+                <div class="order-2 md:order-1">
+                    <img src="https://static.wixstatic.com/media/b40c0f_8a1c5cb55d864d8d9e01f99851f598e9.jpg/v1/fill/w_720,h_555,al_c,q_85,enc_avif,quality_auto/b40c0f_8a1c5cb55d864d8d9e01f99851f598e9.jpg" alt="I fondatori Anima Mundi" class="w-full rounded-xl shadow-lg object-cover">
+                </div>
+                <div class="order-1 md:order-2">
+                    <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-emerald-900 mb-8">I Fondatori</h2>
+                    <ul class="space-y-8 text-stone-600">
+                        <li><span class="font-semibold text-emerald-950">Umberto Alberghini:</span> Laureato in scienze agrarie, abilitato alla professione di Dottore Agronomo.</li>
+                        <li><span class="font-semibold text-emerald-950">Franco Cuoghi:</span> Laureato in scienze agrarie, specializzato in chimica e tecnologie alimentari.</li>
+                        <li><span class="font-semibold text-emerald-950">Marco Montanari:</span> Laureato in scienze agrarie, abilitato alla professione di Dottore Agronomo.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline / Experience (sfondo a slideshow dascorrere 1-4) -->
+    <section class="relative py-8 lg:py-10 border-t border-emerald-100/50 overflow-hidden min-h-[420px] flex items-center">
+        <!-- Layer sfondo che scorre automaticamente -->
+        <div id="slideshow-25anni" class="absolute inset-0">
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center" style="background-image: url('dascorrere/dascorrere1.jpg'); opacity: 1;" data-slide-index="0" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere2.jpg');" data-slide-index="1" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere3.jpg');" data-slide-index="2" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere4.jpg');" data-slide-index="3" aria-hidden="true"></div>
+        </div>
+        <div class="absolute inset-0 bg-white/45" aria-hidden="true"></div>
+        <div class="relative z-10 w-full">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-emerald-900 text-center mb-8 drop-shadow-sm">
+                    Oltre 25 anni nel settore agroalimentare
+                </h2>
+                <div class="max-w-2xl mx-auto">
+                    <ul class="space-y-4">
+                        <li class="flex gap-4 items-start">
+                            <span class="flex-shrink-0 w-3 h-3 mt-2 rounded-full bg-emerald-600"></span>
+                            <span class="text-gray-800 text-base sm:text-lg font-medium drop-shadow-sm">Dal 2001 operiamo nel campo della consulenza agroalimentare, maturando esperienza sul campo.</span>
+                        </li>
+                        <li class="flex gap-4 items-start">
+                            <span class="flex-shrink-0 w-3 h-3 mt-2 rounded-full bg-emerald-600"></span>
+                            <span class="text-gray-800 text-base sm:text-lg font-medium drop-shadow-sm">Supportiamo aziende di ogni dimensione: dai piccoli produttori locali alle realtà industriali.</span>
+                        </li>
+                        <li class="flex gap-4 items-start">
+                            <span class="flex-shrink-0 w-3 h-3 mt-2 rounded-full bg-emerald-600"></span>
+                            <span class="text-gray-800 text-base sm:text-lg font-medium drop-shadow-sm">Specializzazione in sicurezza alimentare, ambiente, energia e certificazioni internazionali.</span>
+                        </li>
+                        <li class="flex gap-4 items-start">
+                            <span class="flex-shrink-0 w-3 h-3 mt-2 rounded-full bg-emerald-600"></span>
+                            <span class="text-gray-800 text-base sm:text-lg font-medium drop-shadow-sm">Aggiornamento costante sulle normative e sugli standard per offrire soluzioni al passo con i tempi.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valori (sfondo a slideshow dascorrere 5-9) -->
+    <section class="relative py-8 lg:py-12 border-t border-emerald-100/50 overflow-hidden">
+        <!-- Layer sfondo che scorre automaticamente -->
+        <div id="slideshow-valori" class="absolute inset-0">
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center" style="background-image: url('dascorrere/dascorrere5.jpg'); opacity: 1;" data-slide-index="0" data-slider="valori" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere6.jpg');" data-slide-index="1" data-slider="valori" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere7.jpg');" data-slide-index="2" data-slider="valori" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere8.jpg');" data-slide-index="3" data-slider="valori" aria-hidden="true"></div>
+            <div class="bg-slide-layer absolute inset-0 bg-cover bg-center opacity-0" style="background-image: url('dascorrere/dascorrere9.jpg');" data-slide-index="4" data-slider="valori" aria-hidden="true"></div>
+        </div>
+        <div class="absolute inset-0 bg-white/10" aria-hidden="true"></div>
+        <div class="relative z-10 w-full">
+            <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-5xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-6 lg:gap-8">
+                    <!-- Cosa facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Cosa facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Consulenze di Sistemi di gestione Aziendale (Qualità, Igiene, Ambiente)</li>
+                        <li>Consulenza per la valorizzazione dei prodotti del settore agro-alimentare</li>
+                        <li>Audit a fornitori</li>
+                        <li>Formazione agli operatori del settore</li>
+                    </ul>
+                </div>
+                <!-- Come lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Come lo facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Con soddisfazione dei nostri clienti</li>
+                        <li>In maniera aperta e costruttiva</li>
+                    </ul>
+                </div>
+                <!-- Dove lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Dove lo facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Direttamente presso la vostra azienda in tutta Italia</li>
+                        <li>Presso la nostra sede</li>
+                        <li>Attraverso il grande mare della rete</li>
+                    </ul>
+                </div>
+                <!-- Perché lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Perché lo facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Perché sappiamo farlo</li>
+                        <li>Perché vogliamo vivere del nostro lavoro</li>
+                    </ul>
+                </div>
+                <!-- Cosa non facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Cosa non facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Scorrettezze professionali</li>
+                        <li>Perdere tempo alle aziende</li>
+                        <li>Miracoli</li>
+                    </ul>
+                </div>
+                <!-- Come non lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Come non lo facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-disc list-inside font-medium">
+                        <li>Di fretta</li>
+                        <li>Senza motivazione</li>
+                    </ul>
+                </div>
+                <!-- Dove non lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Dove non lo facciamo</h3>
+                    <ul class="text-gray-800 text-base space-y-2 list-inside font-medium">
+                        <li>Dove i nostri mezzi non ci consentono di arrivare</li>
+                    </ul>
+                </div>
+                <!-- Perché non lo facciamo -->
+                <div class="bg-emerald-100 rounded-xl p-6 border border-emerald-100/60 shadow-md">
+                    <h3 class="font-serif text-xl sm:text-2xl font-bold text-emerald-900 mb-3">Perché non lo facciamo</h3>
+                    <p class="text-gray-800 text-base font-medium">Per beneficenza; per quella svolgiamo altre attività.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-10 lg:py-12 bg-emerald-100 border-t border-emerald-100/50">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <a href="contatti.html" class="inline-block px-8 py-3 bg-emerald-700 text-white font-semibold rounded-lg hover:bg-emerald-800 transition-colors shadow-md">
+                Contattaci
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-emerald-950 text-emerald-100 py-10">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col gap-6">
+                <p class="font-semibold text-white">ANIMA MUNDI s.n.c. di Alberghini Umberto, Cuoghi Franco e Montanari Marco</p>
+                <p class="text-emerald-100/90 text-sm">Ufficio: via del Tricolore 28 | Sede legale: via Braida 15, 41049 Sassuolo (MO)</p>
+                <p class="text-emerald-100/90 text-sm">P.IVA: 02719790368</p>
+                <p class="text-emerald-100/90 text-sm">
+                    <a href="tel:0536808971" class="hover:text-white transition-colors">Tel. 0536 808971</a>
+                    <span class="mx-2">|</span>
+                    <a href="mailto:info@animamundiweb.it" class="hover:text-white transition-colors">info@animamundiweb.it</a>
+                </p>
+                <div class="flex gap-6 pt-2 border-t border-emerald-800/50">
+                    <a href="index.html" class="text-sm hover:text-white transition-colors">Home</a>
+                    <a href="chisiamo.html" class="text-sm hover:text-white transition-colors">Chi Siamo</a>
+                    <a href="contatti.html" class="text-sm hover:text-white transition-colors">Contatti</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Slideshow sfondo sezione "25 anni" (dascorrere 1-4)
+        (function() {
+            var container = document.getElementById('slideshow-25anni');
+            if (!container) return;
+            var layers = container.querySelectorAll('.bg-slide-layer');
+            var index = 0;
+            setInterval(function() {
+                layers[index].style.opacity = '0';
+                index = (index + 1) % layers.length;
+                layers[index].style.opacity = '1';
+            }, 4000);
+        })();
+
+        // Slideshow sfondo sezione Valori (dascorrere 5-9)
+        (function() {
+            var container = document.getElementById('slideshow-valori');
+            if (!container) return;
+            var layers = container.querySelectorAll('.bg-slide-layer');
+            var index = 0;
+            setInterval(function() {
+                layers[index].style.opacity = '0';
+                index = (index + 1) % layers.length;
+                layers[index].style.opacity = '1';
+            }, 4000);
+        })();
+    </script>
+</body>
+</html>
