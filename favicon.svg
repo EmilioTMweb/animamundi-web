@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Hexagon -->
+  <polygon points="32,2 58,17 58,47 32,62 6,47 6,17" fill="#064e3b" stroke="none"/>
+  <!-- Wheat ear - central stem -->
+  <line x1="32" y1="52" x2="32" y2="14" stroke="#ecfdf5" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Wheat grains - pairs of ellipses along the stem -->
+  <!-- Bottom pair -->
+  <ellipse cx="26" cy="44" rx="4.5" ry="2.2" fill="#ecfdf5" transform="rotate(-30,26,44)"/>
+  <ellipse cx="38" cy="44" rx="4.5" ry="2.2" fill="#ecfdf5" transform="rotate(30,38,44)"/>
+  <!-- Second pair -->
+  <ellipse cx="25" cy="38" rx="4.5" ry="2.2" fill="#ecfdf5" transform="rotate(-35,25,38)"/>
+  <ellipse cx="39" cy="38" rx="4.5" ry="2.2" fill="#ecfdf5" transform="rotate(35,39,38)"/>
+  <!-- Third pair -->
+  <ellipse cx="26" cy="32" rx="4.2" ry="2" fill="#ecfdf5" transform="rotate(-30,26,32)"/>
+  <ellipse cx="38" cy="32" rx="4.2" ry="2" fill="#ecfdf5" transform="rotate(30,38,32)"/>
+  <!-- Fourth pair -->
+  <ellipse cx="27" cy="26" rx="3.8" ry="1.8" fill="#ecfdf5" transform="rotate(-25,27,26)"/>
+  <ellipse cx="37" cy="26" rx="3.8" ry="1.8" fill="#ecfdf5" transform="rotate(25,37,26)"/>
+  <!-- Top pair -->
+  <ellipse cx="28.5" cy="21" rx="3.2" ry="1.6" fill="#ecfdf5" transform="rotate(-20,28.5,21)"/>
+  <ellipse cx="35.5" cy="21" rx="3.2" ry="1.6" fill="#ecfdf5" transform="rotate(20,35.5,21)"/>
+  <!-- Tip grain -->
+  <ellipse cx="32" cy="15" rx="2.5" ry="4" fill="#ecfdf5"/>
+</svg>
